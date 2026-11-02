@@ -1,0 +1,23 @@
+### 📖 [Lixity Wiki](Home.md)
+
+* **[Home](Home.md)**
+* **[Quickstart](Quickstart.md)**
+* **[Editorial Metrics](Editorial-Metrics.md)**
+* **[Research & Dossiers](Research-and-Dossiers.md)**
+* **[Keyboard Shortcuts](Keyboard-Shortcuts-and-Navigation.md)**
+* **[Audio & Direction](Audio-and-Direction.md)**
+
+---
+
+### 🇩🇪 Deutsch
+* **[Schnelleinstieg (DE)](Schnelleinstieg-DE.md)**
+* **[Lektorats-Metriken (DE)](Lektorats-Metriken-DE.md)**
+
+---
+
+### 🔗 External Resources
+* 🌐 [Official Website](https://mfahsold.github.io/lixity/)
+* 💻 [Interactive Demo](https://mfahsold.github.io/lixity/demo/report.html)
+* 💬 [GitHub Discussions](https://github.com/mfahsold/lixity/discussions)
+* 📦 [PyPI Package](https://pypi.org/project/lixity/)
+* 🦋 [Bluesky](https://bsky.app/profile/lixity.bsky.social) · 🐘 [Mastodon](https://mastodon.social/@lixity)
