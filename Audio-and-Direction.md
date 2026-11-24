@@ -1,20 +1,14 @@
-# Audio Direction & Listening 🎙️
+# Audio direction and listening
 
-Listening to prose read aloud is one of the most effective techniques during line editing to catch awkward phrasing, rhythm hitches, and unnatural dialogue cadences.
+Use the [audio manual](https://github.com/mfahsold/lixity/blob/main/docs/AUDIO.md) to choose a
+workflow and check its prerequisites. Recording, local synthesis and explicitly
+configured remote rendering have different requirements and data boundaries.
 
----
-
-## 1. Local Speech Synthesis
-
-Lixity integrates private, offline speech engines:
-
-* **Offline & Private:** Voice generation runs locally (e.g. via Piper TTS or Thorsten VITS). No manuscript bytes are sent to third parties.
-* **OpenAI-Compatible Providers:** Optional support for self-hosted or remote OpenAI-compatible speech services with customizable voices.
-
----
-
-## 2. Chapter Direction & Delivery
-
-* **Pacing & Pauses:** Automatic insertion of breathing room and scene boundary pauses.
-* **Pronunciation Overrides:** Project-wide phonetic rules for fictional names, historical terminology, and dialects (configured in `lixity.toml`).
-* **Audio Auditing:** Verify reading duration, clipping, and loudness metrics to prepare audiobook production plans.
+| I want to… | Guide |
+| --- | --- |
+| Preview how a passage sounds | [Getting started](https://github.com/mfahsold/lixity/blob/main/docs/AUDIO.md#getting-started) |
+| Record or listen back to an author's reading | [Author voice recording and listening](https://github.com/mfahsold/lixity/blob/main/docs/AUDIO.md#author-voice-recording-and-listening) |
+| Change pronunciation, pacing or delivery | [Passage direction](https://github.com/mfahsold/lixity/blob/main/docs/AUDIO.md#passage-direction) · [Pronunciation substitutions](https://github.com/mfahsold/lixity/blob/main/docs/AUDIO.md#pronunciation-substitutions) |
+| Use the teleprompter | [Teleprompter](https://github.com/mfahsold/lixity/blob/main/docs/AUDIO.md#manuscript-teleprompter-direction-cues-phonetics-and-dossier-context) |
+| Put chapter audio in a reading website | [Chapter audio](https://github.com/mfahsold/lixity/blob/main/docs/AUDIO.md#retain-or-import-chapter-audio) |
+| Recover or upgrade existing voice profiles | [Audio settings upgrades and recovery](https://github.com/mfahsold/lixity/blob/main/docs/AUDIO.md#audio-settings-upgrades-and-recovery) |

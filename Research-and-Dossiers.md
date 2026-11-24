@@ -1,45 +1,17 @@
-# Research & Dossiers 📂
+# Research and dossiers
 
-Lixity bridges the gap between factual reference materials and narrative prose.
+The [research manual](https://github.com/mfahsold/lixity/blob/main/docs/research/USAGE.md#find-a-task)
+covers the browser and command-line workflows for retained sources, authored
+claims and decisions, and dossiers. Try the
+[illustrated walkthrough](https://mfahsold.github.io/lixity/guides/research-pdf.html)
+for an example.
 
----
-
-## 1. The Three-Tier Model: Source, Claim, Decision
-
-Lixity keeps historical evidence and literary fiction cleanly separated:
-
-```
-[ Retained Source ] ──> [ Factual Claim ] ──> [ Authorial Decision ]
- (What the document says)  (What you assert)     (How the novel departs or adapts)
-```
-
-1. **Source:** Immutable reference document (archival maps, photographs, historical records, articles).
-2. **Claim:** An asserted factual point linked to cited manuscript quotations.
-3. **Decision:** The documented creative choice (e.g. *“Relocating the historic 1966 tidal flood to November to align with the murder timeline”*).
-
----
-
-## 2. Structuring Dossiers
-
-A **dossier** organizes context, citations, images, and notes around a character, setting, or historical theme.
-
-* **Rich Typography:** Full CommonMark Markdown, LaTeX mathematical formatting (`$...$` and `$$...$$`), and GitHub-style callouts (`[!NOTE]`, `[!TIP]`, `[!WARNING]`).
-* **Side-by-Side Reading:** Open a dossier in the companion drawer next to your manuscript to verify realia while revising.
-* **Collections:** Categorize dossiers into logical groups (e.g., *Harbor Topography*, *Forensic Science*, *Historical Biographies*).
-
----
-
-## 3. Grounding & Vocabulary Comparison
-
-The **Grounding** tool compares reference source vocabulary against your manuscript chapters:
-
-* **Jaccard Index & Simpson Overlap Coefficient:** Measure shared lexical types.
-* **Keyness Analysis (Dunning $G^2$):** Identifies characteristic period terms prominent in the source.
-* **Chapter Density:** Visualizes in which chapters the reference vocabulary is concentrated.
-* **Click-to-Search:** Clicking any term immediately reveals all occurrences in the manuscript.
-
----
-
-## 4. Zotero Integration
-
-Connect directly to Zotero libraries to import archival records, metadata (titles, years, DOIs, call numbers), and research notes into your local project.
+| I want to… | Guide |
+| --- | --- |
+| Retain a source and cite a passage | [Capture and use a source](https://github.com/mfahsold/lixity/blob/main/docs/research/USAGE.md#capture-and-use-a-source-in-the-browser) |
+| Link a manuscript quotation to a claim | [Manuscript associations](https://github.com/mfahsold/lixity/blob/main/docs/research/USAGE.md#associate-a-manuscript-quote-with-a-claim) |
+| Review a figure or scene suggested from the manuscript | [Review a manuscript dossier](https://github.com/mfahsold/lixity/blob/main/docs/ONBOARDING.md#review-a-manuscript-dossier) |
+| Read a dossier beside the manuscript | [Dossier alongside](https://github.com/mfahsold/lixity/blob/main/docs/WORKSPACE.md#read-a-dossier-beside-the-manuscript) |
+| Share a saved dossier as PDF | [Dossier PDF contents](https://github.com/mfahsold/lixity/blob/main/docs/research/USAGE.md#download-a-dossier-as-pdf) |
+| Bring in a selected attachment from Zotero | [Zotero Desktop bridge](https://github.com/mfahsold/lixity/blob/main/docs/research/USAGE.md#zotero-desktop-bridge) |
+| Restore retained sources and authored records | [Archive lifecycle and recovery](https://github.com/mfahsold/lixity/blob/main/docs/research/USAGE.md#storage-lifecycle-and-recovery) · [Paired Zotero and research backup](https://github.com/mfahsold/lixity/blob/main/docs/research/USAGE.md#paired-zoteroresearch-backup-and-restore) |
